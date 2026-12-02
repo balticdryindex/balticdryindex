@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-30",
-  "summary": "BDI fell 58 pts (-1.85%) to 3,079 on 2026-11-30, led by Capesize.",
+  "date": "2026-12-01",
+  "summary": "BDI fell 30 pts (-0.97%) to 3,049 on 2026-12-01, led by Capesize.",
   "drivers": [
-    "capesize_weakness"
+    "capesize_strength"
   ],
   "events": [
     {
       "tag": "streak",
-      "detail": "2 consecutive declines"
+      "detail": "3 consecutive declines"
     }
   ],
   "vessel_notes": {
-    "capesize": "soft",
+    "capesize": "leading",
     "panamax": "leading",
-    "supramax": "soft",
+    "supramax": "leading",
     "handysize": "leading"
   },
   "trend": {
