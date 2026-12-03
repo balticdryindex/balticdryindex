@@ -1,15 +1,10 @@
 {
-  "date": "2026-12-01",
-  "summary": "BDI fell 30 pts (-0.97%) to 3,049 on 2026-12-01, led by Capesize.",
+  "date": "2026-12-03",
+  "summary": "BDI rose 180 pts (+5.90%) to 3,229 on 2026-12-03, led by Capesize.",
   "drivers": [
     "capesize_strength"
   ],
-  "events": [
-    {
-      "tag": "streak",
-      "detail": "3 consecutive declines"
-    }
-  ],
+  "events": [],
   "vessel_notes": {
     "capesize": "leading",
     "panamax": "leading",

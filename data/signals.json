@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-01",
-  "points_available": 92,
+  "date": "2026-12-03",
+  "points_available": 93,
   "sma": {
-    "7d": 3084.6,
-    "30d": 2853.8,
-    "90d": 2996.7,
-    "200d": 2993.9
+    "7d": 3117.3,
+    "30d": 2872.1,
+    "90d": 3002.6,
+    "200d": 2996.4
   },
   "trend": {
     "30d": "up",
     "90d": "up"
   },
-  "momentum_z": 0.18,
-  "volatility_annualized": 0.379,
-  "pct_from_ath": -74.1,
+  "momentum_z": 0.78,
+  "volatility_annualized": 0.389,
+  "pct_from_ath": -72.6,
   "regime": "expansion",
   "note": null,
   "attribution": "Underlying BDI values \u00a9 Baltic Exchange. Indicators computed by BalticDryIndex.com.",
