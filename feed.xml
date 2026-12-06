@@ -5,8 +5,15 @@
   <link>https://www.balticdryindex.com/analysis/</link>
   <description>Weekly BDI market analysis and shipping freight intelligence.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 29 Nov 2026 20:06:34 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 20:01:27 +0000</lastBuildDate>
   <atom:link href="https://www.balticdryindex.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Baltic Dry Index Holds Steady at 3,298 on 4 December 2026]]></title>
+    <link>https://www.balticdryindex.com/analysis/bdi-2026-12-04/</link>
+    <guid isPermaLink="true">https://www.balticdryindex.com/analysis/bdi-2026-12-04/</guid>
+    <description><![CDATA[Baltic Dry Index risess 0 points to 3,298 on 4 December 2026. BCI 5,300, BPI 2,484, BSI 1,858. Daily shipping market analysis.]]></description>
+    <pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
+  </item>
   <item>
     <title><![CDATA[Baltic Dry Index Holds Steady at 3,137 on 27 November 2026]]></title>
     <link>https://www.balticdryindex.com/analysis/bdi-2026-11-27/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://www.balticdryindex.com/analysis/bdi-2026-07-24/</guid>
     <description><![CDATA[Baltic Dry Index risess 0 points to 2,743 on 24 July 2026. BCI 4,285, BPI 2,024, BSI 1,694. Daily shipping market analysis.]]></description>
     <pubDate>Fri, 24 Jul 2026 14:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Baltic Dry Index Holds Steady at 2,752 on 17 July 2026]]></title>
-    <link>https://www.balticdryindex.com/analysis/bdi-2026-07-17/</link>
-    <guid isPermaLink="true">https://www.balticdryindex.com/analysis/bdi-2026-07-17/</guid>
-    <description><![CDATA[Baltic Dry Index risess 0 points to 2,752 on 17 July 2026. BCI 4,097, BPI 2,248, BSI 1,737. Daily shipping market analysis.]]></description>
-    <pubDate>Fri, 17 Jul 2026 14:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
