@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-08",
-  "updated": "00:08 UTC",
+  "date": "2026-12-09",
+  "updated": "04:15 UTC",
   "source": "Baltic Exchange",
   "bdi": {
-    "value": 3336,
-    "prev": 3295,
-    "change": 41,
-    "pct": 1.24
+    "value": 3357,
+    "prev": 3336,
+    "change": 21,
+    "pct": 0.63
   },
   "bci": {
-    "value": 5318,
-    "prev": 5256,
-    "change": 62,
-    "pct": 1.18
+    "value": 5344,
+    "prev": 5318,
+    "change": 26,
+    "pct": 0.49
   },
   "bpi": {
-    "value": 2545,
-    "prev": 2513,
-    "change": 32,
-    "pct": 1.27
+    "value": 2553,
+    "prev": 2545,
+    "change": 8,
+    "pct": 0.31
   },
   "bsi": {
-    "value": 1897,
-    "prev": 1872,
+    "value": 1922,
+    "prev": 1897,
     "change": 25,
-    "pct": 1.34
+    "pct": 1.32
   },
   "bhsi": {
-    "value": 1137,
-    "prev": 1128,
-    "change": 9,
-    "pct": 0.8
+    "value": 1142,
+    "prev": 1137,
+    "change": 5,
+    "pct": 0.44
   },
   "stats": {
     "week52High": 2845,
