@@ -1,21 +1,21 @@
 {
   "horizon_days": 7,
   "available": true,
-  "as_of": "2026-12-09",
-  "last_value": 3357,
+  "as_of": "2026-12-10",
+  "last_value": 3273,
   "projection": [
-    3378,
-    3396,
-    3411,
-    3424,
-    3435,
-    3444,
-    3452
+    3286,
+    3298,
+    3307,
+    3315,
+    3322,
+    3328,
+    3333
   ],
-  "point": 3452,
+  "point": 3333,
   "band": [
-    3261,
-    3643
+    3141,
+    3525
   ],
   "direction": "up",
   "method": "damped-drift baseline",
