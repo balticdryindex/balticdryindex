@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-15",
-  "summary": "BDI fell 16 pts (-0.49%) to 3,223 on 2026-12-15, led by Panamax.",
+  "date": "2026-12-16",
+  "summary": "BDI fell 30 pts (-0.93%) to 3,193 on 2026-12-16, led by Panamax.",
   "drivers": [
     "panamax_weakness"
   ],
   "events": [
     {
       "tag": "streak",
-      "detail": "4 consecutive declines"
+      "detail": "5 consecutive declines"
     }
   ],
   "vessel_notes": {
