@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-17",
-  "points_available": 103,
+  "date": "2026-12-18",
+  "points_available": 104,
   "sma": {
-    "7d": 3243.6,
-    "30d": 3073.4,
-    "90d": 3045.6,
-    "200d": 3022.3
+    "7d": 3217.1,
+    "30d": 3087.8,
+    "90d": 3048.2,
+    "200d": 3023.8
   },
   "trend": {
     "30d": "up",
     "90d": "up"
   },
-  "momentum_z": 0.44,
-  "volatility_annualized": 0.375,
+  "momentum_z": 0.42,
+  "volatility_annualized": 0.373,
   "pct_from_ath": -73.1,
   "regime": "expansion",
   "note": null,
