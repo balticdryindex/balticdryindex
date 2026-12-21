@@ -1,20 +1,15 @@
 {
-  "date": "2026-12-18",
-  "summary": "BDI rose 0 pts (+0.00%) to 3,172 on 2026-12-18, led by Capesize.",
+  "date": "2026-12-21",
+  "summary": "BDI rose 79 pts (+2.49%) to 3,251 on 2026-12-21, led by Capesize.",
   "drivers": [
     "capesize_strength"
   ],
-  "events": [
-    {
-      "tag": "streak",
-      "detail": "7 consecutive declines"
-    }
-  ],
+  "events": [],
   "vessel_notes": {
-    "capesize": "flat",
-    "panamax": "flat",
-    "supramax": "flat",
-    "handysize": "flat"
+    "capesize": "leading",
+    "panamax": "soft",
+    "supramax": "soft",
+    "handysize": "soft"
   },
   "trend": {
     "30d": "up",
