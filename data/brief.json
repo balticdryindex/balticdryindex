@@ -1,15 +1,10 @@
 {
-  "date": "2026-12-22",
-  "summary": "BDI rose 26 pts (+0.80%) to 3,277 on 2026-12-22, led by Capesize.",
+  "date": "2026-12-23",
+  "summary": "BDI fell 18 pts (-0.55%) to 3,259 on 2026-12-23, led by Supramax.",
   "drivers": [
-    "capesize_strength"
+    "supramax_weakness"
   ],
-  "events": [
-    {
-      "tag": "streak",
-      "detail": "2 consecutive gains"
-    }
-  ],
+  "events": [],
   "vessel_notes": {
     "capesize": "leading",
     "panamax": "soft",
