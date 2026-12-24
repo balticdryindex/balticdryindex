@@ -1,12 +1,17 @@
 {
-  "date": "2026-12-23",
-  "summary": "BDI fell 18 pts (-0.55%) to 3,259 on 2026-12-23, led by Supramax.",
+  "date": "2026-12-24",
+  "summary": "BDI fell 11 pts (-0.34%) to 3,248 on 2026-12-24, led by Supramax.",
   "drivers": [
     "supramax_weakness"
   ],
-  "events": [],
+  "events": [
+    {
+      "tag": "streak",
+      "detail": "2 consecutive declines"
+    }
+  ],
   "vessel_notes": {
-    "capesize": "leading",
+    "capesize": "soft",
     "panamax": "soft",
     "supramax": "soft",
     "handysize": "soft"
